@@ -5,20 +5,20 @@
   "5d": {
    "n": 5888,
    "clusters": 609,
-   "meanPct": 0.16,
+   "meanPct": 0.14,
    "medianPct": 0.02,
    "hitRatePct": 50.2,
-   "tNaive": 2.14,
-   "tClustered": 0.63
+   "tNaive": 1.89,
+   "tClustered": 0.53
   },
   "20d": {
    "n": 5750,
    "clusters": 587,
-   "meanPct": 0.09,
+   "meanPct": 0.07,
    "medianPct": -0.13,
    "hitRatePct": 49.2,
-   "tNaive": 0.61,
-   "tClustered": 1.97
+   "tNaive": 0.5,
+   "tClustered": 1.91
   }
  },
  "byVerdict": {
@@ -44,22 +44,22 @@
    "OPEN": {
     "n": 3966,
     "clusters": 538,
-    "meanPct": 0.18,
+    "meanPct": 0.16,
     "medianPct": 0.02,
     "hitRatePct": 50.4,
-    "tNaive": 2.06,
-    "tClustered": -0.05
+    "tNaive": 1.75,
+    "tClustered": -0.18
    }
   },
   "20d": {
    "OPEN": {
     "n": 3896,
     "clusters": 524,
-    "meanPct": 0.15,
+    "meanPct": 0.12,
     "medianPct": -0.01,
     "hitRatePct": 49.9,
-    "tNaive": 0.8,
-    "tClustered": 0.75
+    "tNaive": 0.67,
+    "tClustered": 0.68
    },
    "PRICED_IN": {
     "n": 956,
@@ -83,12 +83,12 @@
  },
  "openMinusPricedIn": {
   "5d": {
-   "diffPct": 0.18,
-   "tWelch": 0.51
+   "diffPct": 0.15,
+   "tWelch": 0.44
   },
   "20d": {
-   "diffPct": -0.14,
-   "tWelch": -0.22
+   "diffPct": -0.16,
+   "tWelch": -0.26
   }
  },
  "caveats": [
