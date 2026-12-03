@@ -1,94 +1,94 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "method": "Validation numbers for the 'Proof' page. Two questions, answered on all history we hold\n(Senate 2023-26 via mirror + House 2026), and reported whatever the answer is:\n\n  1. Does naively following a disclosure make money?          (the tracker-app premise)\n  2. Does the desk's verdict (OPEN vs PRICED_IN) separate outcomes?   (the desk's premise)\n\nMethod: assess each trade as a follower would see it - on the first close AFTER the filing date, so there\nis no look-ahead - then measure direction-adjusted excess return over SPY for the next 5 / 20 trading days.\nObservations are clustered by filing (one filing = one observation) because a member's trades inside one\nfiling are not independent; the naive per-trade t-stat is shown next to it to make the inflation visible.",
  "naiveFollow": {
   "5d": {
-   "n": 5891,
-   "clusters": 610,
+   "n": 6063,
+   "clusters": 613,
    "meanPct": 0.14,
-   "medianPct": 0.02,
-   "hitRatePct": 50.2,
-   "tNaive": 1.92,
-   "tClustered": 0.57
+   "medianPct": 0.0,
+   "hitRatePct": 50.1,
+   "tNaive": 1.89,
+   "tClustered": 0.56
   },
   "20d": {
-   "n": 5758,
-   "clusters": 588,
-   "meanPct": 0.08,
+   "n": 5769,
+   "clusters": 591,
+   "meanPct": 0.07,
    "medianPct": -0.13,
    "hitRatePct": 49.2,
-   "tNaive": 0.53,
-   "tClustered": 1.93
+   "tNaive": 0.49,
+   "tClustered": 1.85
   }
  },
  "byVerdict": {
   "5d": {
-   "REVERSED": {
-    "n": 936,
-    "clusters": 279,
-    "meanPct": 0.41,
-    "medianPct": -0.06,
-    "hitRatePct": 49.1,
-    "tNaive": 2.09,
-    "tClustered": -0.25
-   },
    "PRICED_IN": {
-    "n": 988,
-    "clusters": 276,
-    "meanPct": -0.17,
-    "medianPct": 0.06,
-    "hitRatePct": 50.4,
-    "tNaive": -0.92,
-    "tClustered": -0.62
+    "n": 1008,
+    "clusters": 278,
+    "meanPct": -0.19,
+    "medianPct": 0.05,
+    "hitRatePct": 50.2,
+    "tNaive": -1.05,
+    "tClustered": -0.65
+   },
+   "REVERSED": {
+    "n": 956,
+    "clusters": 279,
+    "meanPct": 0.46,
+    "medianPct": -0.02,
+    "hitRatePct": 49.7,
+    "tNaive": 2.42,
+    "tClustered": -0.19
    },
    "OPEN": {
-    "n": 3967,
-    "clusters": 539,
-    "meanPct": 0.16,
-    "medianPct": 0.02,
-    "hitRatePct": 50.4,
-    "tNaive": 1.76,
-    "tClustered": -0.13
+    "n": 4099,
+    "clusters": 542,
+    "meanPct": 0.14,
+    "medianPct": 0.0,
+    "hitRatePct": 50.1,
+    "tNaive": 1.63,
+    "tClustered": -0.15
    }
   },
   "20d": {
    "OPEN": {
-    "n": 3903,
-    "clusters": 525,
-    "meanPct": 0.13,
-    "medianPct": -0.0,
-    "hitRatePct": 49.9,
-    "tNaive": 0.71,
-    "tClustered": 0.71
-   },
-   "PRICED_IN": {
-    "n": 956,
-    "clusters": 267,
+    "n": 3911,
+    "clusters": 529,
     "meanPct": 0.12,
-    "medianPct": -0.22,
-    "hitRatePct": 48.6,
-    "tNaive": 0.37,
-    "tClustered": 0.78
+    "medianPct": -0.01,
+    "hitRatePct": 49.9,
+    "tNaive": 0.65,
+    "tClustered": 0.63
    },
    "REVERSED": {
-    "n": 899,
-    "clusters": 265,
+    "n": 900,
+    "clusters": 266,
     "meanPct": -0.2,
-    "medianPct": -0.56,
+    "medianPct": -0.57,
     "hitRatePct": 46.6,
-    "tNaive": -0.54,
-    "tClustered": 0.44
+    "tNaive": -0.55,
+    "tClustered": 0.43
+   },
+   "PRICED_IN": {
+    "n": 958,
+    "clusters": 268,
+    "meanPct": 0.13,
+    "medianPct": -0.22,
+    "hitRatePct": 48.6,
+    "tNaive": 0.4,
+    "tClustered": 0.81
    }
   }
  },
  "openMinusPricedIn": {
   "5d": {
    "diffPct": 0.16,
-   "tWelch": 0.47
+   "tWelch": 0.48
   },
   "20d": {
-   "diffPct": -0.15,
-   "tWelch": -0.25
+   "diffPct": -0.2,
+   "tWelch": -0.32
   }
  },
  "caveats": [
