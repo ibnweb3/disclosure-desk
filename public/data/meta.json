@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T07:18:30+00:00",
- "priceAsOf": "2026-12-02",
+ "generatedAt": "2026-12-04T07:57:29+00:00",
+ "priceAsOf": "2026-12-03",
  "feedDays": 90,
- "count": 905,
+ "count": 841,
  "verdicts": {
-  "OPEN": 651,
-  "REVERSED": 146,
-  "PRICED_IN": 95,
+  "OPEN": 587,
+  "REVERSED": 151,
+  "PRICED_IN": 90,
   "UNCLEAR": 12,
   "INVALID": 1
  },
@@ -16,15 +16,15 @@
    "paperReports": 59,
    "tradesSeen": 4934,
    "tradesKept": 3199,
-   "updated": "2026-12-03T07:06:37+00:00"
+   "updated": "2026-12-04T06:49:55+00:00"
   },
   "house": {
-   "filings": 486,
+   "filings": 487,
    "scanned": 58,
    "missing": 0,
-   "markers": 4074,
-   "parsed": 4064,
-   "kept": 3412
+   "markers": 4075,
+   "parsed": 4065,
+   "kept": 3413
   },
   "houseParsePct": 99.8
  },
