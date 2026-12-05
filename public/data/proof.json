@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "method": "Validation numbers for the 'Proof' page. Two questions, answered on all history we hold\n(Senate 2023-26 via mirror + House 2026), and reported whatever the answer is:\n\n  1. Does naively following a disclosure make money?          (the tracker-app premise)\n  2. Does the desk's verdict (OPEN vs PRICED_IN) separate outcomes?   (the desk's premise)\n\nMethod: assess each trade as a follower would see it - on the first close AFTER the filing date, so there\nis no look-ahead - then measure direction-adjusted excess return over SPY for the next 5 / 20 trading days.\nObservations are clustered by filing (one filing = one observation) because a member's trades inside one\nfiling are not independent; the naive per-trade t-stat is shown next to it to make the inflation visible.",
  "naiveFollow": {
   "5d": {
@@ -9,7 +9,7 @@
    "medianPct": 0.0,
    "hitRatePct": 50.0,
    "tNaive": 1.74,
-   "tClustered": 0.44
+   "tClustered": 0.45
   },
   "20d": {
    "n": 5768,
@@ -30,7 +30,7 @@
     "medianPct": -0.01,
     "hitRatePct": 49.8,
     "tNaive": 2.44,
-    "tClustered": -0.25
+    "tClustered": -0.24
    },
    "PRICED_IN": {
     "n": 1010,
@@ -88,7 +88,7 @@
   },
   "20d": {
    "diffPct": -0.21,
-   "tWelch": -0.33
+   "tWelch": -0.34
   }
  },
  "caveats": [
