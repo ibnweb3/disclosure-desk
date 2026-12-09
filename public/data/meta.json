@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T18:25:01+00:00",
+ "generatedAt": "2026-12-09T11:21:55+00:00",
  "priceAsOf": "2026-12-08",
  "feedDays": 90,
- "count": 849,
+ "count": 756,
  "verdicts": {
-  "OPEN": 571,
-  "REVERSED": 171,
-  "PRICED_IN": 94,
+  "OPEN": 490,
+  "REVERSED": 163,
+  "PRICED_IN": 90,
   "UNCLEAR": 12,
   "INVALID": 1
  },
@@ -16,7 +16,7 @@
    "paperReports": 59,
    "tradesSeen": 4939,
    "tradesKept": 3199,
-   "updated": "2026-12-08T04:59:27+00:00"
+   "updated": "2026-12-09T03:45:00+00:00"
   },
   "house": {
    "filings": 497,
