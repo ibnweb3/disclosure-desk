@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "method": "Validation numbers for the 'Proof' page. Two questions, answered on all history we hold\n(Senate 2023-26 via mirror + House 2026), and reported whatever the answer is:\n\n  1. Does naively following a disclosure make money?          (the tracker-app premise)\n  2. Does the desk's verdict (OPEN vs PRICED_IN) separate outcomes?   (the desk's premise)\n\nMethod: assess each trade as a follower would see it - on the first close AFTER the filing date, so there\nis no look-ahead - then measure direction-adjusted excess return over SPY for the next 5 / 20 trading days.\nObservations are clustered by filing (one filing = one observation) because a member's trades inside one\nfiling are not independent; the naive per-trade t-stat is shown next to it to make the inflation visible.",
  "naiveFollow": {
   "5d": {
-   "n": 6088,
-   "clusters": 620,
-   "meanPct": 0.12,
-   "medianPct": -0.0,
-   "hitRatePct": 50.0,
-   "tNaive": 1.7,
-   "tClustered": 0.39
+   "n": 6130,
+   "clusters": 621,
+   "meanPct": 0.11,
+   "medianPct": -0.01,
+   "hitRatePct": 49.9,
+   "tNaive": 1.51,
+   "tClustered": 0.37
   },
   "20d": {
    "n": 5778,
@@ -24,31 +24,31 @@
  "byVerdict": {
   "5d": {
    "OPEN": {
-    "n": 4110,
-    "clusters": 546,
-    "meanPct": 0.13,
-    "medianPct": -0.0,
-    "hitRatePct": 50.0,
-    "tNaive": 1.42,
-    "tClustered": -0.25
+    "n": 4145,
+    "clusters": 547,
+    "meanPct": 0.11,
+    "medianPct": -0.01,
+    "hitRatePct": 49.8,
+    "tNaive": 1.27,
+    "tClustered": -0.27
    },
    "REVERSED": {
-    "n": 968,
-    "clusters": 282,
-    "meanPct": 0.47,
-    "medianPct": -0.0,
-    "hitRatePct": 49.9,
-    "tNaive": 2.44,
-    "tClustered": -0.24
+    "n": 971,
+    "clusters": 283,
+    "meanPct": 0.44,
+    "medianPct": -0.01,
+    "hitRatePct": 49.7,
+    "tNaive": 2.29,
+    "tClustered": -0.36
    },
    "PRICED_IN": {
-    "n": 1010,
-    "clusters": 281,
+    "n": 1014,
+    "clusters": 282,
     "meanPct": -0.21,
     "medianPct": 0.03,
     "hitRatePct": 50.1,
-    "tNaive": -1.14,
-    "tClustered": -0.69
+    "tNaive": -1.16,
+    "tClustered": -0.7
    }
   },
   "20d": {
