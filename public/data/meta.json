@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T21:34:39+00:00",
+ "generatedAt": "2026-12-14T14:04:13+00:00",
  "priceAsOf": "2026-12-11",
  "feedDays": 90,
- "count": 705,
+ "count": 700,
  "verdicts": {
-  "OPEN": 431,
-  "PRICED_IN": 102,
+  "OPEN": 430,
+  "PRICED_IN": 100,
   "REVERSED": 160,
-  "UNCLEAR": 11,
+  "UNCLEAR": 9,
   "INVALID": 1
  },
  "coverage": {
