@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-15T13:57:39+00:00",
+ "generatedAt": "2026-12-16T08:35:02+00:00",
  "priceAsOf": "2026-12-14",
  "feedDays": 90,
- "count": 697,
+ "count": 706,
  "verdicts": {
-  "REVERSED": 161,
-  "OPEN": 426,
-  "PRICED_IN": 100,
+  "OPEN": 429,
+  "PRICED_IN": 104,
+  "REVERSED": 163,
   "UNCLEAR": 9,
   "INVALID": 1
  },
  "coverage": {
   "senate": {
-   "reports": 564,
+   "reports": 566,
    "paperReports": 59,
-   "tradesSeen": 4946,
-   "tradesKept": 3199,
-   "updated": "2026-12-15T05:00:07+00:00"
+   "tradesSeen": 4948,
+   "tradesKept": 3200,
+   "updated": "2026-12-16T02:15:33+00:00"
   },
   "house": {
-   "filings": 513,
+   "filings": 516,
    "scanned": 68,
    "missing": 0,
-   "markers": 4136,
-   "parsed": 4123,
-   "kept": 3460
+   "markers": 4148,
+   "parsed": 4135,
+   "kept": 3468
   },
   "houseParsePct": 99.7
  },
