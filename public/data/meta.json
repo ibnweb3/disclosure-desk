@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T12:45:44+00:00",
- "priceAsOf": "2026-12-17",
+ "generatedAt": "2026-12-18T22:00:24+00:00",
+ "priceAsOf": "2026-12-18",
  "feedDays": 90,
- "count": 776,
+ "count": 783,
  "verdicts": {
-  "OPEN": 531,
-  "REVERSED": 137,
-  "UNCLEAR": 11,
   "PRICED_IN": 96,
+  "OPEN": 530,
+  "REVERSED": 145,
+  "UNCLEAR": 11,
   "INVALID": 1
  },
  "coverage": {
@@ -19,12 +19,12 @@
    "updated": "2026-12-18T01:28:38+00:00"
   },
   "house": {
-   "filings": 522,
+   "filings": 524,
    "scanned": 68,
    "missing": 0,
-   "markers": 4250,
-   "parsed": 4237,
-   "kept": 3560
+   "markers": 4258,
+   "parsed": 4245,
+   "kept": 3567
   },
   "houseParsePct": 99.7
  },
