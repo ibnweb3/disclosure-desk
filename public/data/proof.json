@@ -18,7 +18,7 @@
    "medianPct": -0.15,
    "hitRatePct": 49.1,
    "tNaive": 0.65,
-   "tClustered": 1.92
+   "tClustered": 1.93
   }
  },
  "byVerdict": {
@@ -30,7 +30,7 @@
     "medianPct": -0.0,
     "hitRatePct": 50.0,
     "tNaive": 1.81,
-    "tClustered": 0.44
+    "tClustered": 0.45
    },
    "REVERSED": {
     "n": 978,
@@ -73,7 +73,7 @@
    "OPEN": {
     "n": 3957,
     "clusters": 535,
-    "meanPct": 0.15,
+    "meanPct": 0.16,
     "medianPct": -0.03,
     "hitRatePct": 49.8,
     "tNaive": 0.84,
