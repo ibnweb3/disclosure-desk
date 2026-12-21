@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T21:37:48+00:00",
+ "generatedAt": "2026-12-21T05:40:35+00:00",
  "priceAsOf": "2026-12-18",
  "feedDays": 90,
- "count": 783,
+ "count": 782,
  "verdicts": {
   "PRICED_IN": 96,
-  "OPEN": 532,
+  "OPEN": 531,
   "REVERSED": 143,
   "UNCLEAR": 11,
   "INVALID": 1
